@@ -1,0 +1,8 @@
+fever,cough,sneezing,running_nose,headache,body_pain,loss_of_taste,shortness_of_breath,rash,joint_pain,muscle_pain,chills,sweating,abdominal_pain,weakness,loss_of_appetite,disease
+0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,Common Cold
+1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Flu
+1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,COVID 19
+1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,Dengue
+1,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,Malaria
+1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,Typhoid
+
